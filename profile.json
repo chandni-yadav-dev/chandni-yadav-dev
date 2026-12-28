@@ -1,0 +1,39 @@
+
+{
+  "username": "chandni-yadav-dev",
+  "name": "Chandni Yadav",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Odoo Developer",
+    "Python Developer",
+    "Building ERP Applications"
+  ],
+  "chips": [
+    "Odoo 19",
+    "Learning in public"
+  ],
+  "headlines": [
+    "Building practical applications with Python and Odoo.",
+    "Developing an Odoo 19 Library Management System.",
+    "Learning, building and growing as a developer."
+  ],
+  "about": "I am an Odoo and Python developer focused on building practical applications and learning backend development. I am currently developing a Library Management System using Odoo 19 and working with Python, PostgreSQL and Git.",
+  "now": "Building my Odoo 19 Library Management System and improving my Python and PostgreSQL skills.",
+  "links": [],
+  "work_subtitle": "Projects and technologies I am learning and building.",
+  "projects": [
+    {
+      "repo": "odoo19-library-management",
+      "description": "A Library Management System developed using Odoo 19 to manage books, members, issues, reservations and fines.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "python",
+    "postgres",
+    "git",
+    "odoo",
+    "linux"
+  ]
+}
