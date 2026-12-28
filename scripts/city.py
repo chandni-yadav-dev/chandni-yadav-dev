@@ -209,10 +209,14 @@ def render(d):
         o.append(countup(x + 14, y + 57, val, b + .3, 28, ACCENT if i < 2 else "#ffffff"))
 
     # languages: donut that draws itself, then turns slowly
-    total = sum(v[0] for _, v in d["langs"]) or 1
-    top = d["langs"][:5]
-    rest = total - sum(v[0] for _, v in top)
-    parts = [(nm, v[0], v[1]) for nm, v in top] + ([("Other", rest, "#5b6078")] if rest > 0 else [])
+    python_data = next(
+    ((name, value) for name, value in d["langs"] if name.lower() == "python"),
+    None
+    )
+    top = [python_data] if python_data else []
+    total = sum(v[0] for _, v in top) or 1
+    rest = 0
+    parts = [(nm, v[0], v[1]) for nm, v in top]
     cx, cy, R = 930, 560, 56
     circ = 2 * math.pi * R
     o.append(appear(f'<text x="{x0}" y="{cy - 88}" {FONT} font-size="15" font-weight="700" fill="#ffffff">Top languages</text>'
